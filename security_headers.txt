@@ -1,0 +1,16 @@
+HTTP/1.1 302 Found
+Server: nginx
+Date: Thu, 17 Dec 2026 05:04:05 GMT
+Content-Type: text/html; charset=UTF-8
+Connection: keep-alive
+Set-Cookie: security=impossible; path=/; HttpOnly
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+Set-Cookie: PHPSESSID=02a1d960ce2e16b7b6e7b141d6601ec9; expires=Fri, 18 Dec 2026 05:04:05 GMT; Max-Age=86400; path=/; domain=127.0.0.1; HttpOnly; SameSite=Strict
+Location: login.php
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+Content-Security-Policy: default-src 'self'; script-src 'self';
+
